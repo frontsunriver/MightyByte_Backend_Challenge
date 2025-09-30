@@ -1,5 +1,14 @@
 # MightyByte Backend - URL Shortener with Push Delivery
 
+## Author information
+### Username
+Jhonrel Acharon
+
+### Country
+Philippines
+
+## Project
+
 Run:
 
 ```
